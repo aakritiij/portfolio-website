@@ -23,32 +23,6 @@ export const profileData = {
   projects: [
     {
       id: 1,
-      title: "Tata Group Cybersecurity Analyst Simulation – IAM Developer",
-      description: "Conducted IAM readiness assessments and aligned solutions with business and user needs. Designed and integrated OAuth 2.0 and SAML authentication flows, prioritizing both security and usability.",
-      technologies: ["IAM", "OAuth 2.0", "SAML", "UX Problem Solving"],
-      highlights: [
-        "Conducted comprehensive IAM readiness assessments",
-        "Designed secure OAuth 2.0 and SAML authentication flows",
-        "Optimized workflows through UX-focused problem solving",
-        "Ensured security and usability in authentication systems"
-      ],
-      category: "Identity Management"
-    },
-    {
-      id: 2,
-      title: "Mastercard Cybersecurity Analyst – Virtual Experience",
-      description: "Performed risk assessments and data analysis to improve product workflows. Recommended user-centric enhancements to strengthen security while maintaining ease of use.",
-      technologies: ["Risk Assessment", "Data Analysis", "Security Enhancement"],
-      highlights: [
-        "Performed comprehensive risk assessments",
-        "Conducted data analysis to improve product workflows",
-        "Recommended user-centric security enhancements",
-        "Balanced security improvements with user experience"
-      ],
-      category: "SOC Operations"
-    },
-    {
-      id: 3,
       title: "Phishing Email Detection System",
       description: "Built an email spam detector using Logistic Regression and Natural Language Processing. Applied UX-focused improvements by analyzing phishing patterns to enhance real-world usability.",
       technologies: ["Python", "NLP", "Scikit-learn", "Logistic Regression"],
@@ -61,7 +35,7 @@ export const profileData = {
       category: "Threat Detection"
     },
     {
-      id: 4,
+      id: 2,
       title: "Pneumonia Detection using Deep Learning",
       description: "Developed a deep learning model to detect pneumonia from X-ray images. Improved model accuracy while ensuring results were interpretable for healthcare practitioners.",
       technologies: ["Python", "TensorFlow", "Deep Learning", "Medical Imaging"],
