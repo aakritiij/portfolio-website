@@ -8,6 +8,7 @@ const Footer = () => {
   const quickLinks = [
     { label: 'About', href: '#about' },
     { label: 'Skills', href: '#skills' },
+    { label: 'Experience', href: '#professional-experience' },
     { label: 'Projects', href: '#projects' },
     { label: 'Certifications', href: '#certifications' },
     { label: 'Education', href: '#education' },
