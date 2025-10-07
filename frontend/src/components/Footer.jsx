@@ -117,9 +117,7 @@ const Footer = () => {
         {/* Bottom Section */}
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row items-center justify-between">
           <div className="flex items-center text-slate-500 text-sm mb-4 md:mb-0">
-            <span>© {currentYear} Aakriti Jaketia. Made with </span>
-            <Heart className="h-4 w-4 text-red-400 mx-1" />
-            <span>for cybersecurity excellence.</span>
+            <span>© {currentYear} Aakriti Jaketia. Dedicated to advancing cybersecurity and digital protection.</span>
           </div>
           
           <div className="flex items-center space-x-6 text-slate-500 text-sm">
