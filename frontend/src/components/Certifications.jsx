@@ -77,7 +77,7 @@ const Certifications = () => {
             </div>
             
             <div className="bg-gradient-to-br from-green-500/10 to-emerald-500/5 rounded-xl border border-green-500/20 p-6 text-center">
-              <div className="text-3xl font-bold text-green-400 mb-2">2024</div>
+              <div className="text-3xl font-bold text-green-400 mb-2">2025</div>
               <p className="text-slate-300 font-medium">Most Recent</p>
               <p className="text-slate-500 text-sm mt-1">Staying current with trends</p>
             </div>
