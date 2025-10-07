@@ -85,7 +85,7 @@ export const profileData = {
     {
       name: "Tata Group - Cybersecurity Analyst Job Simulation",
       issuer: "Tata Group",
-      date: "2024",
+      date: "2025",
       credentialId: "TATA-CS-001"
     },
     {
@@ -93,18 +93,6 @@ export const profileData = {
       issuer: "Mastercard",
       date: "2024",
       credentialId: "MC-CS-001"
-    },
-    {
-      name: "Data Science Foundation",
-      issuer: "Professional Certification Body",
-      date: "2023",
-      credentialId: "DSF-2023"
-    },
-    {
-      name: "Data Science with Python",
-      issuer: "Professional Certification Body",
-      date: "2023",
-      credentialId: "DSP-2023"
     }
   ],
   
