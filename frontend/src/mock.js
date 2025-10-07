@@ -14,10 +14,10 @@ export const profileData = {
   about: "Driven by curiosity and a passion for cybersecurity, I'm currently pursuing my Bachelor's in Computer Science with a specialization in Information Security. I thrive on understanding how digital threats evolve and how we can build robust defenses against them. My goal is to contribute to the cybersecurity community by applying both technical skills and analytical thinking to solve complex security challenges.",
   
   skills: [
-    { category: "Programming", items: ["Python", "JavaScript", "SQL", "Bash Scripting"] },
+    { category: "Programming", items: ["Python", "SQL", "Bash Scripting"] },
     { category: "Cybersecurity", items: ["Network Security", "Threat Detection", "IAM", "Incident Response", "SOC Operations"] },
-    { category: "Tools & Technologies", items: ["Wireshark", "Nmap", "Burp Suite", "Splunk", "Microsoft Defender"] },
-    { category: "Frameworks", items: ["NIST Cybersecurity Framework", "ISO 27001", "OWASP"] }
+    { category: "Tools & Technologies", items: ["Wireshark", "Nmap", "Burp Suite", "Splunk", "Microsoft Defender", "TensorFlow", "Scikit-learn"] },
+    { category: "Frameworks", items: ["NIST Cybersecurity Framework", "ISO 27001", "OWASP", "OAuth 2.0", "SAML"] }
   ],
   
   projects: [
