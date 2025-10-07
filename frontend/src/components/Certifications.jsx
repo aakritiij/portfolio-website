@@ -72,8 +72,8 @@ const Certifications = () => {
               <div className="text-3xl font-bold text-blue-400 mb-2">
                 {profileData.certifications.length}
               </div>
-              <p className="text-slate-300 font-medium">Total Certifications</p>
-              <p className="text-slate-500 text-sm mt-1">Across multiple domains</p>
+              <p className="text-slate-300 font-medium">Active Certifications</p>
+              <p className="text-slate-500 text-sm mt-1">Industry recognized</p>
             </div>
             
             <div className="bg-gradient-to-br from-green-500/10 to-emerald-500/5 rounded-xl border border-green-500/20 p-6 text-center">
