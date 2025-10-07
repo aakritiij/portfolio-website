@@ -86,13 +86,29 @@ export const profileData = {
       name: "Tata Group - Cybersecurity Analyst Job Simulation",
       issuer: "Tata Group",
       date: "2025",
-      credentialId: "TATA-CS-001"
+      credentialId: "TATA-CS-001",
+      description: "Conducted IAM readiness assessments and aligned solutions with business and user needs. Designed and integrated OAuth 2.0 and SAML authentication flows, prioritizing both security and usability.",
+      highlights: [
+        "Conducted comprehensive IAM readiness assessments",
+        "Designed secure OAuth 2.0 and SAML authentication flows", 
+        "Optimized workflows through UX-focused problem solving",
+        "Ensured security and usability in authentication systems"
+      ],
+      technologies: ["IAM", "OAuth 2.0", "SAML", "UX Problem Solving"]
     },
     {
       name: "Mastercard - Cybersecurity Job Simulation",
       issuer: "Mastercard",
       date: "2024",
-      credentialId: "MC-CS-001"
+      credentialId: "MC-CS-001",
+      description: "Performed risk assessments and data analysis to improve product workflows. Recommended user-centric enhancements to strengthen security while maintaining ease of use.",
+      highlights: [
+        "Performed comprehensive risk assessments",
+        "Conducted data analysis to improve product workflows",
+        "Recommended user-centric security enhancements",
+        "Balanced security improvements with user experience"
+      ],
+      technologies: ["Risk Assessment", "Data Analysis", "Security Enhancement"]
     }
   ],
   
