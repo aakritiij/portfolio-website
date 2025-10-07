@@ -51,15 +51,38 @@ export const profileData = {
   
   certifications: [
     {
-      name: "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
+      name: "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)",
       issuer: "Microsoft",
       date: "2024",
       credentialId: "SC-900"
     },
     {
-      name: "Tata Group - Cybersecurity Analyst Job Simulation",
-      issuer: "Tata Group",
-      date: "2025",
+      name: "Google Cybersecurity Certificate",
+      issuer: "Google via Coursera",
+      date: "2024",
+      credentialId: "GCC-2024"
+    },
+    {
+      name: "Certified in Cybersecurity (CC)",
+      issuer: "ISC2",
+      date: "2024",
+      credentialId: "ISC2-CC-2024"
+    },
+    {
+      name: "Linux Fundamental",
+      issuer: "TryHackMe",
+      date: "2024",
+      credentialId: "THM-LF-2024"
+    }
+  ],
+  
+  professionalExperience: [
+    {
+      id: 1,
+      title: "Cybersecurity Analyst - IAM Developer",
+      company: "Tata Group",
+      type: "Virtual Job Simulation",
+      date: "March 2025",
       credentialId: "TATA-CS-001",
       description: "Conducted IAM readiness assessments and aligned solutions with business and user needs. Designed and integrated OAuth 2.0 and SAML authentication flows, prioritizing both security and usability.",
       highlights: [
@@ -68,12 +91,15 @@ export const profileData = {
         "Optimized workflows through UX-focused problem solving",
         "Ensured security and usability in authentication systems"
       ],
-      technologies: ["IAM", "OAuth 2.0", "SAML", "UX Problem Solving"]
+      technologies: ["IAM", "OAuth 2.0", "SAML", "UX Problem Solving"],
+      focus: "Identity & Access Management"
     },
     {
-      name: "Mastercard - Cybersecurity Job Simulation",
-      issuer: "Mastercard",
-      date: "2024",
+      id: 2,
+      title: "Cybersecurity Analyst",
+      company: "Mastercard",
+      type: "Virtual Job Simulation", 
+      date: "July 2024",
       credentialId: "MC-CS-001",
       description: "Performed risk assessments and data analysis to improve product workflows. Recommended user-centric enhancements to strengthen security while maintaining ease of use.",
       highlights: [
@@ -82,7 +108,8 @@ export const profileData = {
         "Recommended user-centric security enhancements",
         "Balanced security improvements with user experience"
       ],
-      technologies: ["Risk Assessment", "Data Analysis", "Security Enhancement"]
+      technologies: ["Risk Assessment", "Data Analysis", "Security Enhancement"],
+      focus: "Risk Management & Analysis"
     }
   ],
   
