@@ -54,22 +54,6 @@ const Certifications = () => {
                     </Badge>
                   </div>
 
-                  {cert.description && (
-                    <div className="mt-3 pt-3 border-t border-slate-700">
-                      <p className="text-xs text-slate-400 mb-2">{cert.description}</p>
-                      {cert.highlights && (
-                        <ul className="text-xs text-slate-500 space-y-1">
-                          {cert.highlights.map((highlight, idx) => (
-                            <li key={idx} className="flex items-start">
-                              <div className="w-1 h-1 bg-blue-400 rounded-full mt-1.5 mr-2 flex-shrink-0"></div>
-                              {highlight}
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </div>
-                  )}
-
                   {cert.credentialId && (
                     <div className="mt-3 pt-3 border-t border-slate-700">
                       <p className="text-xs text-slate-500">
