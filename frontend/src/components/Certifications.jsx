@@ -102,7 +102,7 @@ const Certifications = () => {
             
             <div className="grid md:grid-cols-2 gap-8">
               <div>
-                <h4 className="text-lg font-semibold text-blue-300 mb-4">Next Certifications</h4>
+                <h4 className="text-lg font-semibold text-blue-300 mb-4">Ongoing Certifications</h4>
                 <ul className="space-y-3">
                   <li className="flex items-start text-slate-300">
                     <div className="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3"></div>
@@ -114,7 +114,7 @@ const Certifications = () => {
                   </li>
                   <li className="flex items-start text-slate-300">
                     <div className="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3"></div>
-                    <span>CISSP Associate Certification</span>
+                    <span>Cisco Certified Support Technician (CCST)</span>
                   </li>
                 </ul>
               </div>
