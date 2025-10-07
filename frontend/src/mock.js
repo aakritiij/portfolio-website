@@ -23,51 +23,55 @@ export const profileData = {
   projects: [
     {
       id: 1,
-      title: "Network Vulnerability Scanner",
-      description: "Developed a Python-based network scanner that identifies open ports, services, and potential vulnerabilities in network infrastructure.",
-      technologies: ["Python", "Nmap", "Socket Programming", "Threat Intelligence APIs"],
+      title: "Tata Group Cybersecurity Analyst Simulation – IAM Developer",
+      description: "Conducted IAM readiness assessments and aligned solutions with business and user needs. Designed and integrated OAuth 2.0 and SAML authentication flows, prioritizing both security and usability.",
+      technologies: ["IAM", "OAuth 2.0", "SAML", "UX Problem Solving"],
       highlights: [
-        "Automated scanning of 1000+ network endpoints",
-        "Integration with CVE database for vulnerability assessment",
-        "Real-time reporting with risk prioritization"
+        "Conducted comprehensive IAM readiness assessments",
+        "Designed secure OAuth 2.0 and SAML authentication flows",
+        "Optimized workflows through UX-focused problem solving",
+        "Ensured security and usability in authentication systems"
       ],
-      category: "Security Tools"
+      category: "Identity Management"
     },
     {
       id: 2,
-      title: "SOC Incident Response Automation",
-      description: "Created an automated incident response system that classifies security alerts and initiates appropriate response procedures.",
-      technologies: ["Python", "JSON", "API Integration", "Log Analysis"],
+      title: "Mastercard Cybersecurity Analyst – Virtual Experience",
+      description: "Performed risk assessments and data analysis to improve product workflows. Recommended user-centric enhancements to strengthen security while maintaining ease of use.",
+      technologies: ["Risk Assessment", "Data Analysis", "Security Enhancement"],
       highlights: [
-        "Reduced false positive alerts by 40%",
-        "Automated tier-1 SOC analyst tasks",
-        "Integration with SIEM platforms"
+        "Performed comprehensive risk assessments",
+        "Conducted data analysis to improve product workflows",
+        "Recommended user-centric security enhancements",
+        "Balanced security improvements with user experience"
       ],
       category: "SOC Operations"
     },
     {
       id: 3,
-      title: "IAM Access Review Dashboard",
-      description: "Built a comprehensive dashboard for reviewing user access rights and identifying potential privilege escalation risks.",
-      technologies: ["Python", "React", "REST APIs", "Active Directory"],
+      title: "Phishing Email Detection System",
+      description: "Built an email spam detector using Logistic Regression and Natural Language Processing. Applied UX-focused improvements by analyzing phishing patterns to enhance real-world usability.",
+      technologies: ["Python", "NLP", "Scikit-learn", "Logistic Regression"],
       highlights: [
-        "Visualized access patterns for 500+ users",
-        "Automated detection of dormant accounts",
-        "Risk-based access recommendations"
+        "Developed ML-based phishing detection system",
+        "Utilized Logistic Regression and NLP techniques",
+        "Applied UX-focused improvements for better usability",
+        "Enhanced real-world detection accuracy through pattern analysis"
       ],
-      category: "Identity Management"
+      category: "Threat Detection"
     },
     {
       id: 4,
-      title: "Phishing Detection System",
-      description: "Machine learning model to detect phishing emails using natural language processing and URL analysis.",
-      technologies: ["Python", "Machine Learning", "NLP", "Email Security APIs"],
+      title: "Pneumonia Detection using Deep Learning",
+      description: "Developed a deep learning model to detect pneumonia from X-ray images. Improved model accuracy while ensuring results were interpretable for healthcare practitioners.",
+      technologies: ["Python", "TensorFlow", "Deep Learning", "Medical Imaging"],
       highlights: [
-        "95% accuracy in phishing detection",
-        "Real-time email scanning capabilities",
-        "Integration with email security gateways"
+        "Built deep learning model for medical image analysis",
+        "Achieved high accuracy in pneumonia detection from X-rays",
+        "Ensured model interpretability for healthcare professionals",
+        "Translated user needs into technical solutions"
       ],
-      category: "Threat Detection"
+      category: "Machine Learning"
     }
   ],
   
