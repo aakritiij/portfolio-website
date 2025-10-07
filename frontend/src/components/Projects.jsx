@@ -8,7 +8,7 @@ import { profileData } from '../mock';
 const Projects = () => {
   const [activeFilter, setActiveFilter] = useState('All');
   
-  const categories = ['All', 'SOC Operations', 'Identity Management', 'Threat Detection', 'Machine Learning'];
+  const categories = ['All', 'Threat Detection', 'Machine Learning'];
   
   const categoryIcons = {
     "SOC Operations": Users,
