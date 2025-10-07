@@ -84,8 +84,8 @@ const Certifications = () => {
             
             <div className="bg-gradient-to-br from-purple-500/10 to-pink-500/5 rounded-xl border border-purple-500/20 p-6 text-center">
               <div className="text-3xl font-bold text-purple-400 mb-2">3</div>
-              <p className="text-slate-300 font-medium">Industry Leaders</p>
-              <p className="text-slate-500 text-sm mt-1">Microsoft, Tata, Mastercard</p>
+              <p className="text-slate-300 font-medium">In Progress</p>
+              <p className="text-slate-500 text-sm mt-1">CompTIA+, CEH, CCST</p>
             </div>
           </div>
 
