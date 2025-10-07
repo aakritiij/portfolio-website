@@ -11,10 +11,10 @@ const Projects = () => {
   const categories = ['All', 'SOC Operations', 'Identity Management', 'Threat Detection', 'Machine Learning'];
   
   const categoryIcons = {
-    "Security Tools": Shield,
     "SOC Operations": Users,
     "Identity Management": Code,
-    "Threat Detection": Search
+    "Threat Detection": Search,
+    "Machine Learning": Shield
   };
 
   const filteredProjects = activeFilter === 'All' 
