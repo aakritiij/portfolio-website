@@ -21,6 +21,7 @@ const Home = () => {
         <Hero />
         <About />
         <Skills />
+        <ProfessionalExperience />
         <Projects />
         <Certifications />
         <Education />
